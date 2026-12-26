@@ -2,16 +2,16 @@
 
 **English** · [简体中文](README_zh.md)
 
-Source for [Momo](https://zhaoyiming.github.io/), a personal blog built with Hexo. This branch contains the posts, theme sources and site configuration.
+Source for [Momo](https://zhaoyiming.github.io/), a personal blog built with Hexo. Edit posts, themes and configuration in [zhaoyiming/blog](https://github.com/zhaoyiming/zhaoyiming/tree/main/blog). The [Pages repository](https://github.com/zhaoyiming/zhaoyiming.github.io) hosts the published blog.
 
 [Read the blog](https://zhaoyiming.github.io/)　·　[Posts](source/_posts/)　·　[Themes](themes/)　·　[Site settings](_config.yml)
 
 ## Preview locally
 
-With Node.js and npm installed, run from the repository root.
+With Node.js and npm installed, run these commands from the directory containing this README.
 
 ```bash
-npm ci
+npm ci --ignore-scripts
 npx hexo server
 ```
 
