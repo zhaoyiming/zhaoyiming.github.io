@@ -74,9 +74,6 @@ pagination_dir: page
 ## Themes: https://hexo.io/themes/
 theme: fluid
 
-# Deployment
-## Docs: https://hexo.io/docs/deployment.html
-deploy: 
-  type: git
-  repository: git@github.com:zhaoyiming/zhaoyiming.github.io.git
-  branch: master
+# Publish from a checkout of the shared Pages branch to preserve /research-cv/.
+# See CONTRIBUTING.md in zhaoyiming/zhaoyiming.
+deploy: []
