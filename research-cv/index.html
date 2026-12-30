@@ -57,7 +57,7 @@
 <section id="research"><div class="wrap">
   <div class="project-heading" id="llm">
     <h2>Research projects and platforms</h2>
-    <div class="links"><a href="#rua">RUA</a><a href="#multi-agent">H²MAR · Multi-agent reasoning</a></div>
+    <div class="links"><a href="#rua">RUA</a></div>
   </div>
   <div class="theme">
         <h3 id="low-altitude">Low-altitude perception and early warning</h3>
@@ -83,17 +83,6 @@
           <h4>SQRCF-UAV <span>Streaming detection</span></h4><p>I pass object queries between successive radar and camera frames to update UAV positions and velocities as measurements arrive.</p>
           <div class="setup" id="stream-platform"><h5>ROS 2 streaming prototype</h5><p>ROS 2 synchronizes radar and camera data. An RTX 4060 laptop runs inference and displays 3D detections and velocity estimates.</p></div>
           <div class="platform-gallery"><a class="platform-shot" href="assets/platforms/sqrcf-field.webp" aria-haspopup="dialog" data-title="SQRCF-UAV · Hardware"><img loading="lazy" decoding="async" src="assets/platforms/sqrcf-field.webp" alt="Outdoor deployment with two UAVs and a laptop"><span>Hardware</span></a><a class="platform-shot" href="assets/platforms/sqrcf-ros.png" aria-haspopup="dialog" data-title="SQRCF-UAV · Live view"><img loading="lazy" decoding="async" src="assets/platforms/sqrcf-ros.png" alt="ROS 2 input streams, 3D estimates, camera overlay and bird’s-eye view"><span>Live view</span></a></div><div class="links"><a href="#sqrcf-paper">Submitted manuscript</a></div>
-        </article><article class="project" id="risk">
-          <div class="figure">
-            <a class="paper-figure" href="assets/figures/h2mar-overview.png" aria-haspopup="dialog">
-              <img loading="lazy" decoding="async" src="assets/figures/h2mar-overview.png" alt="Risk assessment across a gap in UAV detections">
-              <span class="figure-caption"><span>H²MAR · Fig. 1</span><span>Enlarge <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6.5" cy="6.5" r="5"/><path d="M10 10l5 5M4 6.5h5m-2.5-2.5v5"/></svg></span></span>
-            </a>
-            <dl><div><dt>Annotated decisions</dt><dd>8,921</dd></div><div><dt>Offline macro-F1 (4B)</dt><dd>86.92%</dd></div></dl>
-          </div>
-          <h4 id="multi-agent">H²MAR <span>Flight risk assessment</span></h4><p>H²MAR uses multi-agent reasoning to assess flight risk. Agents estimate risk from UAV motion while a language model checks flight permissions and route constraints.</p>
-          <div class="setup" id="risk-platform"><h5>Real-time monitoring and alerts</h5><p>On an RTX 4060 laptop, H²MAR-0.8B updates motion risk while a second process checks the flight context. The 4B score above is from offline tests.</p></div>
-          <div class="platform-gallery"><a class="platform-shot" href="assets/platforms/h2mar-field.webp" aria-haspopup="dialog" data-title="H²MAR · Monitoring station"><img loading="lazy" decoding="async" src="assets/platforms/h2mar-field.webp" alt="Field station with a radar, camera and inference laptop"><span>Monitoring station</span></a><a class="platform-shot" href="assets/platforms/h2mar-console.png" aria-haspopup="dialog" data-title="H²MAR · Alert console"><img loading="lazy" decoding="async" src="assets/platforms/h2mar-console.png" alt="Flight replay showing the aircraft track, protected zone, and two risk estimates"><span>Alert console</span></a></div><div class="links" id="multi-agent-platform"><a class="diagram" href="assets/figures/h2mar-agents.png" aria-haspopup="dialog" data-title="H²MAR · Fig. 2 · Multi-agent framework" data-description="Six agents extract motion cues from 3D detections. Two more classify flight behavior and estimate risk. A language model reviews the result in context.">Multi-agent framework</a><a class="diagram" href="assets/platforms/h2mar-timeline.png" aria-haspopup="dialog" data-title="H²MAR · Fig. 4 · Processing timeline" data-description="Detection and motion analysis continue while the language model reviews the first frame.">Processing timeline</a><a href="#contact">Discuss this work</a></div>
         </article></div>
       </div><div class="theme">
         <h3 id="embodied-ai">Embodied AI and aerial navigation</h3>

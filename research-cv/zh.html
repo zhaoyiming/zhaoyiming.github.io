@@ -57,7 +57,7 @@
 <section id="research"><div class="wrap">
   <div class="project-heading" id="llm">
     <h2>研究项目与实验平台</h2>
-    <div class="links"><a href="#rua">RUA</a><a href="#multi-agent">H²MAR · 多智能体推理</a></div>
+    <div class="links"><a href="#rua">RUA</a></div>
   </div>
   <div class="theme">
         <h3 id="low-altitude">低空感知与风险预警</h3>
@@ -83,17 +83,6 @@
           <h4>SQRCF-UAV <span>流式三维检测</span></h4><p>我将雷达与相机融合从单帧检测扩展到连续观测。模型在相邻帧间传递目标查询，持续更新无人机的位置与速度。</p>
           <div class="setup" id="stream-platform"><h5>ROS 2 实时检测平台</h5><p>ROS 2 同步雷达点云与图像，搭载 RTX 4060 的笔记本实时推理，显示三维检测框与速度估计。</p></div>
           <div class="platform-gallery"><a class="platform-shot" href="assets/platforms/sqrcf-field.webp" aria-haspopup="dialog" data-title="SQRCF-UAV · 外场设备"><img loading="lazy" decoding="async" src="assets/platforms/sqrcf-field.webp" alt="在线检测设备与两款实测无人机"><span>外场设备</span></a><a class="platform-shot" href="assets/platforms/sqrcf-ros.png" aria-haspopup="dialog" data-title="SQRCF-UAV · 实时界面"><img loading="lazy" decoding="async" src="assets/platforms/sqrcf-ros.png" alt="实时点云与图像输入、三维位置与速度估计、检测框与俯视图"><span>实时界面</span></a></div><div class="links"><a href="#sqrcf-paper">在投稿件</a></div>
-        </article><article class="project" id="risk">
-          <div class="figure">
-            <a class="paper-figure" href="assets/figures/h2mar-overview.png" aria-haspopup="dialog">
-              <img loading="lazy" decoding="async" src="assets/figures/h2mar-overview.png" alt="无人机短暂漏检前后的风险评估">
-              <span class="figure-caption"><span>H²MAR · 图 1</span><span>放大 <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6.5" cy="6.5" r="5"/><path d="M10 10l5 5M4 6.5h5m-2.5-2.5v5"/></svg></span></span>
-            </a>
-            <dl><div><dt>标注决策</dt><dd>8,921</dd></div><div><dt>离线宏平均 F1（4B）</dt><dd>86.92%</dd></div></dl>
-          </div>
-          <h4 id="multi-agent">H²MAR <span>飞行风险评估</span></h4><p>H²MAR 通过多智能体推理评估飞行风险。多个智能体根据目标运动判断飞行行为和初始风险，大语言模型则结合飞行授权和航线限制异步复核。</p>
-          <div class="setup" id="risk-platform"><h5>实时监测与预警平台</h5><p>H²MAR-0.8B 在 RTX 4060 笔记本上实时更新运动风险，并异步复核飞行上下文。上方 4B 成绩来自离线评测。</p></div>
-          <div class="platform-gallery"><a class="platform-shot" href="assets/platforms/h2mar-field.webp" aria-haspopup="dialog" data-title="H²MAR · 监测现场"><img loading="lazy" decoding="async" src="assets/platforms/h2mar-field.webp" alt="外场的毫米波雷达、相机和推理设备"><span>监测现场</span></a><a class="platform-shot" href="assets/platforms/h2mar-console.png" aria-haspopup="dialog" data-title="H²MAR · 预警界面"><img loading="lazy" decoding="async" src="assets/platforms/h2mar-console.png" alt="监测回放中的无人机轨迹、保护区与两路风险判断"><span>预警界面</span></a></div><div class="links" id="multi-agent-platform"><a class="diagram" href="assets/figures/h2mar-agents.png" aria-haspopup="dialog" data-title="H²MAR · 图 2 · 多智能体框架" data-description="六个感知智能体从三维检测结果中提取运动线索，两个推理智能体分别判断飞行行为和初始风险，再由大语言模型结合飞行条件复核。">多智能体框架</a><a class="diagram" href="assets/platforms/h2mar-timeline.png" aria-haspopup="dialog" data-title="H²MAR · 图 4 · 处理时序" data-description="大语言模型复核首帧风险时，检测与运动分析仍在继续。">处理时序</a><a href="#contact">交流在研工作</a></div>
         </article></div>
       </div><div class="theme">
         <h3 id="embodied-ai">具身智能与无人机导航</h3>
